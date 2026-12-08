@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 13: System Performance Monitoring
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To analyze system performance by monitoring CPU, memory, disk activity and running processes using Linux commands.
+
+CONCEPT USED
+System performance monitoring; CPU utilization; memory and swap; disk input/output; running processes; top, htop, vmstat, iostat and free.
+
+RELATED PROGRAM / COMMANDS
+top; htop; vmstat; iostat; free -h. Use q or F10 to exit interactive monitors and Ctrl+C to stop continuous monitoring.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

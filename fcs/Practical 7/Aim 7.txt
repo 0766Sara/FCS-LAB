@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 7: Version Control with Git
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To understand Git version control by creating a repository, staging files, committing changes and viewing commit history.
+
+CONCEPT USED
+Distributed version control; repositories; working directory, staging area and commits; Git history and common Git commands.
+
+RELATED PROGRAM / COMMANDS
+git init; git status; git add; git commit; git log; git diff; git restore; git branch; git remote.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

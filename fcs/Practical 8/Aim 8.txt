@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 8: Basic Linux Command-Line Operations
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To practice basic Linux command-line operations for file management, navigation, viewing files and getting command help.
+
+CONCEPT USED
+Linux command-line interface; paths and directories; file operations; viewing file contents; command help and documentation.
+
+RELATED PROGRAM / COMMANDS
+pwd; ls; cd; mkdir; touch; cp; mv; rm; cat; less; man; help.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

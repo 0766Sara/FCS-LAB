@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 4: Basic and User Status Commands
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To learn basic Linux user, system-status, help, history, date, and system-control commands.
+
+CONCEPT USED
+Linux user identity and privileges; manual/help systems; shell history; system and hardware information; time, uptime, memory and terminal status.
+
+RELATED PROGRAM / COMMANDS
+su; sudo; man; help; history; who; whoami; id; uname; uptime; free; tty; cal; date; hostname; reboot; clear.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

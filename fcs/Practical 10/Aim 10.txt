@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 10: Cloud Computing Service Models
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To understand IaaS, PaaS and SaaS cloud service models and perform a basic cloud-based practical activity.
+
+CONCEPT USED
+Cloud computing; Infrastructure as a Service (IaaS), Platform as a Service (PaaS), and Software as a Service (SaaS).
+
+RELATED PROGRAM / COMMANDS
+IaaS activity: create a cloud VM and use pwd, ls, mkdir cloudlab, cd cloudlab, echo and cat. PaaS: explore Google App Engine. SaaS: create and share a Google Docs document.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 6: Linux Memory Management
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To understand Linux memory monitoring and memory allocation using free, vmstat, malloc() and sbrk().
+
+CONCEPT USED
+RAM and swap monitoring; virtual memory statistics; dynamic memory allocation; heap memory and allocation system calls/functions.
+
+RELATED PROGRAM / COMMANDS
+free; free -h; vmstat; malloc(); sbrk(); compile and run the memory-allocation demonstration programs shown in the practical.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

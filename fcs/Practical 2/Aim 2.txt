@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 2: Basic Linux Commands
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To practice Linux navigation, file manipulation, file viewing, and command-location/help commands.
+
+CONCEPT USED
+Linux filesystem navigation; absolute and relative paths; ls and cd; copying, moving and removing files; cat and less; whereis and whatis.
+
+RELATED PROGRAM / COMMANDS
+pwd; ls -l; cd; mkdir -p; cp -v; mv -v; rm -r -i; cat -n; less; whereis; whatis.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

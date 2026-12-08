@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 1: Linux Installation, GCC Compiler and Makefile
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To install, configure and customize Linux in a virtual machine, understand GCC compilation and execution, and automate program building using a Makefile.
+
+CONCEPT USED
+Linux operating system and virtual machines; GCC compiler stages and flags; compiling and running C programs; file timestamps; Makefile targets and dependencies.
+
+RELATED PROGRAM / COMMANDS
+GCC/Makefile commands and sample C build: gcc --version; gcc -Wall -c main.c; gcc main.o -o main; ./main; make; make clean. The practical also uses Linux installation and timestamp commands such as touch and stat.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 12: Virtualization Using Oracle VirtualBox
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To understand virtualization by creating and using an Ubuntu virtual machine in Oracle VirtualBox.
+
+CONCEPT USED
+Virtualization; host and guest systems; VirtualBox; virtual CPU, RAM, storage and network; Ubuntu installation and terminal operations.
+
+RELATED PROGRAM / COMMANDS
+Create an Ubuntu-Lab VM in VirtualBox; allocate RAM and virtual disk; install Ubuntu; run pwd, ls, mkdir lab, cd lab, echo, cat, uname -a and free -h.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

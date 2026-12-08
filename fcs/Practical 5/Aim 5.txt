@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 5: Process Creation and Management Using System Calls
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To understand process creation and management using fork(), exec() and wait(), including parent-child relationships and process lifecycle.
+
+CONCEPT USED
+Operating-system processes; process identifiers; parent and child processes; process creation, execution replacement and synchronization with fork(), exec() and wait().
+
+RELATED PROGRAM / COMMANDS
+System-call demonstration using C programs with fork(), exec() and wait(); include the relevant headers and compile/run the program as shown in the practical.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

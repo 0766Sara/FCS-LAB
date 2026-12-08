@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 11: Cloud-Based Virtual Machine on Google Cloud
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To create and configure a cloud-based Ubuntu virtual machine and perform basic Linux operations on it.
+
+CONCEPT USED
+Cloud virtual machines; Google Cloud Compute Engine; Ubuntu Linux; SSH access; directories, files, memory, disk and OS information.
+
+RELATED PROGRAM / COMMANDS
+Cloud VM steps in Google Cloud Compute Engine; access through SSH; run pwd, ls, mkdir cloudlab, cd cloudlab, echo, cat, whoami, free -h, df -h and uname -a.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 9: GitHub Repository Management
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To create and synchronize local and remote GitHub repositories using Git commands.
+
+CONCEPT USED
+Local and remote repositories; GitHub hosting; remotes; pushing, pulling, cloning and fetching; synchronization and version history.
+
+RELATED PROGRAM / COMMANDS
+git init; git add; git commit; git remote add origin <repository-url>; git push; git pull; git clone; git fetch.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.

@@ -1,0 +1,17 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+PRACTICAL 3: Directory-Oriented Linux Commands
+
+Name: Sara
+Roll No.: 2610990766
+Group: G10
+
+AIM
+To understand and use directory-oriented Linux commands such as cd, pwd, mkdir and rmdir.
+
+CONCEPT USED
+Directory hierarchy and working-directory concepts; creating, changing, listing and removing directories; command options.
+
+RELATED PROGRAM / COMMANDS
+pwd; ls; cd; mkdir; mkdir -p; rmdir; directory path examples.
+
+Note: The complete practical text (excluding screenshots/images) is provided in the second file in this folder.
